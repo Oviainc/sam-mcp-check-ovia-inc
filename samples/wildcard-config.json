@@ -1,0 +1,1 @@
+{"default_policy":"allow","enrollment":{"auto_enroll":true,"register":true},"info_endpoint":{"oidc_info_public":true},"policy_bindings":[{"principal":"sam:system:authenticated","services":["*"],"targets":["*"]}]}
