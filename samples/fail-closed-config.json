@@ -1,0 +1,1 @@
+{"default_policy":"fail_closed","enrollment":{"auto_enroll":true,"ban_check":true,"claim_filter":["approved-tenant","approved-team"]},"info_endpoint":{"oidc_info_public":false,"requires_authentication":true},"policy_bindings":[{"principal":"sam:system:authenticated","services":["inference","a2a-relay"],"targets":["node-a","node-b"]}]}
