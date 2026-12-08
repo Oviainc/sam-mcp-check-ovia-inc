@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This repository carries the SAM / MCP gateway checker, built by OVIA from the CVE watch: a local, offline checker for Google OSS Agent Mesh (SAM, now google/agentmesh) against two critical vulnerabilities published on October 19, 2026, in a version mode and a config-audit mode, printing a scored report with a PASS or FLAG line per check. Nothing supplied to the checker leaves the machine.
 
