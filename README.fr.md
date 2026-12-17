@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tout le monde, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite la technologie pour tout le monde, dans tout domaine : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 Ce dépôt contient le vérificateur de passerelle SAM / MCP, construit par OVIA à partir de la veille CVE : un vérificateur local et hors ligne pour Google OSS Agent Mesh (SAM, désormais google/agentmesh) face à deux vulnérabilités critiques publiées le 19 octobre 2026, avec un mode version et un mode d'audit de configuration, qui imprime un rapport noté avec une ligne PASS ou FLAG par vérification. Rien de ce qui est fourni au vérificateur ne quitte la machine.
 
