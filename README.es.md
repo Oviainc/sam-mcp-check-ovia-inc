@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo ello gestionado de principio a fin.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquiera, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo ello gestionado de principio a fin.
 
 Este repositorio contiene el verificador de puerta de enlace SAM / MCP, construido por OVIA a partir de la vigilancia de CVE: un verificador local y sin conexión para Google OSS Agent Mesh (SAM, ahora google/agentmesh) frente a dos vulnerabilidades críticas publicadas el 19 de octubre de 2026, en un modo de versión y un modo de auditoría de configuración, que imprime un informe puntuado con una línea PASS o FLAG por cada comprobación. Nada de lo que se suministra al verificador sale de la máquina.
 
