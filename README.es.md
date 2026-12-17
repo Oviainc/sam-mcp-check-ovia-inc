@@ -170,4 +170,4 @@ python3 -m unittest test_sam_mcp_check -v
 
 ¿Tiene preguntas?
 
-Licencia: desarrollado por OVIA; la cobertura comercial continua se licencia a través de PSICAN INC en condiciones de tarifa de licencia o mensuales. La herramienta en sí no se vende.
+Licencia: desarrollado por OVIA; OVIA conserva todos los derechos de licencia. La cobertura comercial se licencia directamente por OVIA en condiciones de tarifa de licencia o mensuales. La herramienta en sí no se vende.
