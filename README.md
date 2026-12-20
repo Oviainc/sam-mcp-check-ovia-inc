@@ -1,5 +1,18 @@
 # SAM / MCP Check, an OVIA original
 
+Check Google OSS Agent Mesh (SAM) and MCP deployments against CVE-2026-102503 and CVE-2026-103091, two critical authentication vulnerabilities scored 9.3.
+
+Sample output, version mode on an affected build:
+
+```text
+[FLAG] CVE-2026-102503
+[FLAG] CVE-2026-103091
+Recommended target: move to 0.1.0-alpha.9 or later.
+Score: 0 of 2 checks passed, 2 flagged.
+```
+
+Run it: `python3 sam_mcp_check.py --version 0.1.0-alpha.2`
+
 ## OVIA Inc Studio Lab
 
 OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
